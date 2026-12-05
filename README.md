@@ -25,15 +25,23 @@ For example, the repository root contains `innosynch_ai/`, whose Odoo technical 
 .
 ├── README.md                 # This collection overview
 ├── innosynch_ai/              # Standalone Odoo addon
+│   ├── __manifest__.py
+│   ├── README.md              # Addon documentation
+│   ├── models/
+│   ├── views/
+│   ├── wizard/
+│   ├── security/
+│   ├── tests/
+│   └── static/description/
 └── innosynch_product_feeds/   # Standalone Odoo addon
     ├── __manifest__.py
     ├── README.md              # Addon documentation
+    ├── controllers/
     ├── models/
     ├── views/
-    ├── wizard/
     ├── security/
     ├── tests/
-    └── static/description/    # Odoo Apps listing assets
+    └── static/description/
 ```
 
 New addons should be added as sibling directories. Include a valid `__manifest__.py` and a README in each addon, and document its supported Odoo version, dependencies, installation, configuration, license, and tests.
