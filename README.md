@@ -16,7 +16,7 @@ Use each module's guide for its setup steps, settings, screenshots, troubleshoot
 Clone the collection on the release branch:
 
 ```bash
-git clone --branch 19.0 https://github.com/lamichhaneamrit/Innosynch_odd_modules.git
+git clone --branch 19.0 https://github.com/lamichhaneamrit/Innosynch_oddo_modules.git
 ```
 
 Add the cloned repository directory to your Odoo `addons_path`, restart Odoo, update the Apps list, and install the addon you need. Odoo will require the dependencies listed in that addon's manifest. For Docker, mount the repository directory into the Odoo container and include the mounted path in `addons_path`.

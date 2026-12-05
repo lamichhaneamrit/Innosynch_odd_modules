@@ -313,7 +313,7 @@ The command requires an installed Odoo server and a database configured for it. 
 
 ## Source code and releases
 
-Source code, issues and new versions: [github.com/lamichhaneamrit/Innosynch_odd_modules](https://github.com/lamichhaneamrit/Innosynch_odd_modules)
+Source code, issues and new versions: [github.com/lamichhaneamrit/Innosynch_oddo_modules](https://github.com/lamichhaneamrit/Innosynch_oddo_modules)
 (branch `19.0` for Odoo 19). The addon directory and technical name are `innosynch_ai`; keep them unchanged,
 because model names, access rules, tests and translations refer to it.
 
