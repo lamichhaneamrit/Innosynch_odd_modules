@@ -1,0 +1,1190 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* innosynch_ai
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 19:36+0000\n"
+"PO-Revision-Date: 2026-12-05 19:36+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/wizard/ai_translate_wizard.py:0
+msgid "%(count)s products translated into %(langs)s."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_connection.py:0
+msgid "%(name)s answered: %(answer)s"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid ""
+"%(provider)s does not know the model \"%(model)s\". Check the model name of "
+"the AI connection."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid ""
+"%(provider)s rate limit or quota reached. Wait a moment or check your plan "
+"and billing at the provider."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "%(provider)s rejected the API key. Check the key of the AI connection."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "%(provider)s returned an error (HTTP %(status)s)."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "%s did not answer within %s seconds. Please try again."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.product_template_only_form_view
+msgid "<span class=\"o_stat_text\">AI Translate</span>"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.product_template_only_form_view
+msgid "<span class=\"o_stat_text\">AI Writer</span>"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "<span class=\"text-warning\">No AI connection yet. Start here:</span>"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.actions.act_window,name:innosynch_ai.action_innosynch_ai_connection
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "AI Connections"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.view_order_form
+msgid "AI E-mail"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/sale_order.py:0
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_email_wizard_form
+msgid "AI E-mail Draft"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/product_template.py:0
+#: code:addons/innosynch_ai/wizard/ai_product_text_wizard.py:0
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "AI Product Text"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.view_order_form
+msgid "AI Summary"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/product_template.py:0
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid "AI Translate"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.actions.act_window,name:innosynch_ai.action_innosynch_ai_log
+msgid "AI Usage Log"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/sale_order.py:0
+msgid "AI summary"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/wizard/ai_product_text_wizard.py:0
+msgid "AI texts written for %s products."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.actions.act_window,name:innosynch_ai.action_innosynch_ai_translate
+msgid "AI: Translate Products"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.actions.act_window,name:innosynch_ai.action_innosynch_ai_product_text
+msgid "AI: Write Product Texts"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__api_key
+msgid "API Key"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "Access"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__active
+msgid "Active"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__active_lang_count
+msgid "Active Lang Count"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid ""
+"Add ChatGPT, Claude, Gemini, Mistral or any OpenAI-compatible AI with your "
+"own API key. Add, archive or delete them at any time."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.actions.act_window,help:innosynch_ai.action_innosynch_ai_connection
+msgid "Add your first AI connection"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:res.groups,name:innosynch_ai.group_ai_manager
+msgid "Administrator"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__group_ids
+msgid "Allowed Groups"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_connection__provider__anthropic
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__provider__anthropic
+msgid "Anthropic Claude"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_email_wizard__intent__delay
+msgid "Apologize for a delivery delay"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "Apply"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__base_url
+msgid "Base URL"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__isy_ai_brand_voice
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Brand Voice"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:res.groups,comment:innosynch_ai.group_ai_user
+msgid ""
+"Can use the AI buttons with the AI connections allowed for their groups."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_email_wizard_form
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "Claude declined this request. Please rephrase the input and try again."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "Claude returned an empty answer (stop reason: %s)."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_innosynch_ai_product_text_wizard__keywords
+msgid "Comma separated, optional"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__connection_id
+msgid "Connection"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__purpose__test
+msgid "Connection test"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_connection.py:0
+msgid "Connection works"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.ui.menu,name:innosynch_ai.menu_innosynch_ai_connection
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Connections"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "Content"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "Could not reach %(provider)s: %(error)s"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__create_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__create_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__create_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__create_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__create_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__create_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__create_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__create_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_email_wizard__intent__custom
+msgid "Custom (describe below)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__partner_id
+msgid "Customer"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__isy_ai_connection_order_email_id
+msgid "Customer E-mails"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__purpose__order_email
+msgid "Customer e-mail draft"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_form
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_list
+msgid "Date"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__isy_ai_default_connection_id
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Default AI"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_service__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_product_template__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_sale_order__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__document_name
+msgid "Document"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__res_id
+msgid "Document ID"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__res_model
+msgid "Document Model"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.view_order_form
+msgid "Draft an e-mail to the customer in their language"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__duration_ms
+msgid "Duration (ms)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "E.g. a strong model for shop texts and a cheap one for summaries."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__state__error
+msgid "Error"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__error_message
+msgid "Error Message"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_search
+msgid "Errors"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid ""
+"Every AI request with user, tokens and duration. Prompts and answers are "
+"never stored."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "Everyone with the AI User right"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid ""
+"Existing translations of the selected texts are replaced. You can still\n"
+"                    edit every translation afterwards with the language button next to the field."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__instructions
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__instructions
+msgid "Extra Instructions"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_email_wizard__intent__followup
+msgid "Follow up on a quotation"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__tone__friendly
+msgid "Friendly"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_email_wizard__intent__payment
+msgid "Friendly payment reminder"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "Gemini returned an empty answer (finish reason: %s)."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "Gemini returned no answer (reason: %s)."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "Generate"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "Generate & Apply"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "Get a Key"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid ""
+"Give users the access right 'Innosynch AI: User' in Settings > Users. Limit "
+"a connection to some groups with its 'Allowed Groups' field."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_connection__provider__gemini
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__provider__gemini
+msgid "Google Gemini"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__has_api_key
+msgid "Has Api Key"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__has_ecommerce
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__has_ecommerce
+msgid "Has Ecommerce"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_service__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_product_template__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__id
+#: model:ir.model.fields,field_description:innosynch_ai.field_sale_order__id
+msgid "ID"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.ui.menu,name:innosynch_ai.menu_innosynch_ai_root
+#: model:res.groups.privilege,name:innosynch_ai.res_groups_privilege_innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Innosynch AI"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_innosynch_ai_connection
+msgid "Innosynch AI Connection"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_innosynch_ai_service
+msgid "Innosynch AI Service"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_innosynch_ai_log
+msgid "Innosynch AI Usage Log"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_innosynch_ai_email_wizard
+msgid "Innosynch AI: draft customer e-mail"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_innosynch_ai_product_text_wizard
+msgid "Innosynch AI: generate product texts"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_innosynch_ai_translate_wizard
+msgid "Innosynch AI: translate products"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__tokens_in
+msgid "Input Tokens"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "Internal notes, e.g. budget or contract details"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__isy_ai_connection_count
+msgid "Isy Ai Connection Count"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_list
+msgid "Key Set"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__key_url
+msgid "Key Url"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__lang
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__lang
+msgid "Language"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid "Languages"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__write_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__write_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__write_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__write_uid
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__write_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__write_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__write_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__write_date
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__length
+msgid "Length"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__length__long
+msgid "Long (several paragraphs, SEO)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Manage AI Connections"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid "Manage Languages"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Manage Users"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:res.groups,comment:innosynch_ai.group_ai_manager
+msgid ""
+"Manages AI connections and API keys, chooses which AI handles which feature "
+"and sees the usage of all users."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__length__medium
+msgid "Medium (1 paragraph + bullet points)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_connection__provider__mistral
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__provider__mistral
+msgid "Mistral AI (EU)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__model_name
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__model_name
+msgid "Model"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__model_placeholder
+msgid "Model Placeholder"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_innosynch_ai_connection__model_name
+msgid ""
+"Model identifier of the provider, e.g. gpt-5-mini, claude-opus-5-5, "
+"gemini-3.8-flash, mistral-small-latest or llama3.3."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__name
+msgid "Name"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid ""
+"No AI connection is set up yet.\n"
+"\n"
+"An administrator can add one in Sales > Configuration > Innosynch AI > Connections."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.actions.act_window,help:innosynch_ai.action_innosynch_ai_log
+msgid "No AI requests yet"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__note
+msgid "Note"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_innosynch_ai_connection__base_url
+msgid ""
+"Only for 'Other (OpenAI-compatible)', e.g. http://localhost:11434/v1 "
+"(Ollama), https://openrouter.ai/api/v1, https://api.groq.com/openai/v1, "
+"https://api.deepseek.com"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_innosynch_ai_connection__group_ids
+msgid ""
+"Only members of these groups may use this connection. Leave empty to allow "
+"every AI user."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid "Only one language is active. Activate the languages you sell in first."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Open Usage Log"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_connection__provider__openai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__provider__openai
+msgid "OpenAI (ChatGPT)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Optional style rules added to every AI text."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_res_config_settings__isy_ai_brand_voice
+msgid ""
+"Optional style rules added to every request, e.g. 'Friendly, short "
+"sentences, use the informal Du in German, no emojis'."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_innosynch_ai_product_text_wizard__instructions
+msgid "Optional, e.g. 'mention free shipping in Germany'"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__order_id
+msgid "Order"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__isy_ai_connection_order_summary_id
+msgid "Order Summaries"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_email_wizard__intent__status
+msgid "Order status update"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__purpose__order_summary
+msgid "Order summary"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__purpose__other
+msgid "Other"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_connection__provider__custom
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__provider__custom
+msgid "Other (OpenAI-compatible: Ollama, OpenRouter, Groq, DeepSeek, ...)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__tokens_out
+msgid "Output Tokens"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "Paste the API key of the provider"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Per Feature (optional)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.actions.act_window,help:innosynch_ai.action_innosynch_ai_connection
+msgid ""
+"Pick a provider (ChatGPT, Claude, Gemini, Mistral or any OpenAI-compatible\n"
+"               server such as Ollama), paste your API key and click <strong>Test Connection</strong>.\n"
+"               You can add as many connections as you like and remove them at any time."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__tone__playful
+msgid "Playful"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.view_order_form
+msgid "Post a short AI summary of this order in the chatter"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__tone__premium
+msgid "Premium / Luxury"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__state__preview
+msgid "Preview"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_product_template
+msgid "Product"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__product_count
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__product_count
+msgid "Product Count"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__translate_name
+msgid "Product Name"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__isy_ai_connection_product_text_id
+msgid "Product Texts"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__purpose__product_text
+msgid "Product text"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__product_tmpl_ids
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__product_tmpl_ids
+msgid "Products"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__tone__professional
+msgid "Professional"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__provider
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__provider
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_search
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_search
+msgid "Provider"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_email_wizard__intent
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__purpose
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_search
+msgid "Purpose"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "Regenerate"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "Review and edit the texts, then click <strong>Apply</strong>."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__keywords
+msgid "SEO Keywords"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__write_sale
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__translate_sale
+msgid "Sales Description"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__result_sale
+msgid "Sales Description (preview)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model,name:innosynch_ai.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/wizard/ai_translate_wizard.py:0
+msgid ""
+"Select at least one target language. Activate more languages in Settings > "
+"Languages first."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/wizard/ai_translate_wizard.py:0
+msgid "Select at least one text to translate."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/wizard/ai_product_text_wizard.py:0
+msgid "Select at least one text to write."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/wizard/ai_email_wizard.py:0
+msgid "Send E-mail"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_connection__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.actions.act_window,name:innosynch_ai.action_innosynch_ai_settings
+#: model:ir.ui.menu,name:innosynch_ai.menu_innosynch_ai_settings
+msgid "Settings"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__result_ecommerce
+msgid "Shop Description (preview)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__length__short
+msgid "Short (2-3 sentences)"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__state
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__state
+msgid "State"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_innosynch_ai_connection__api_key
+msgid "Stored in the database, readable by AI administrators only."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "Style"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__state__done
+msgid "Success"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_product_text_wizard__tone__technical
+msgid "Technical / B2B"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_list
+msgid "Test"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "Test Connection"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_innosynch_ai_product_text_wizard__write_sale
+msgid "Text printed on quotations, orders and invoices"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid "Texts to translate"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_email_wizard__intent__thanks
+msgid "Thank you for the order"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid ""
+"The AI answer was not valid JSON:\n"
+"%s"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid ""
+"The AI connection \"%(name)s\" has no API key.\n"
+"\n"
+"An administrator can add it in Sales > Configuration > Innosynch AI > Connections.\n"
+"Get a key here: %(url)s"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid ""
+"The AI connection \"%(name)s\" needs a Base URL and a model name.\n"
+"\n"
+"Examples:\n"
+"Ollama: http://localhost:11434/v1 with model llama3.3\n"
+"OpenRouter: https://openrouter.ai/api/v1 with model mistralai/mistral-small"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "The AI returned an empty answer (finish reason: %s)."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_email_wizard_form
+msgid ""
+"The draft opens in the normal e-mail editor. Nothing is sent until you click"
+" Send."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_search
+msgid "This Month"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__tone
+msgid "Tone"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_list
+msgid "Total"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_translate_wizard_form
+msgid "Translate"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__source_lang
+msgid "Translate From"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__target_lang_ids
+msgid "Translate Into"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.product_template_only_form_view
+msgid "Translate name and descriptions into all active languages"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields.selection,name:innosynch_ai.selection__innosynch_ai_log__purpose__translate
+msgid "Translation"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_res_config_settings__isy_ai_connection_translate_id
+msgid "Translations"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_service.py:0
+msgid "Unexpected answer from the AI provider: %s"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.ui.menu,name:innosynch_ai.menu_innosynch_ai_log
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Usage Log"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.actions.act_window,help:innosynch_ai.action_innosynch_ai_log
+msgid ""
+"Use the AI buttons on products and sales orders. Every request shows up here\n"
+"               with tokens and duration. Prompts and answers are never stored."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,help:innosynch_ai.field_res_config_settings__isy_ai_default_connection_id
+msgid "Used by every AI feature that has no connection of its own below."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Used by every feature without its own choice below."
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_log__user_id
+#: model:res.groups,name:innosynch_ai.group_ai_user
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_log_view_search
+msgid "User"
+msgstr ""
+
+#. module: innosynch_ai
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_product_text_wizard__write_ecommerce
+#: model:ir.model.fields,field_description:innosynch_ai.field_innosynch_ai_translate_wizard__translate_ecommerce
+msgid "Website Shop Description"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Which AI does what"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "Who may use AI"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_email_wizard_form
+msgid "Write Draft"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.product_template_only_form_view
+msgid "Write sales and shop descriptions with AI"
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_connection.py:0
+msgid ""
+"You are not allowed to use AI features. Ask your administrator to give you "
+"the access right 'Innosynch AI: User'."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_connection.py:0
+msgid ""
+"You are not allowed to use the AI connection \"%s\". Ask your administrator "
+"to add one of your groups to its allowed groups."
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "e.g. Claude for product texts"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.res_config_settings_view_form
+msgid "e.g. Friendly, short sentences, no emojis"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "e.g. mention the 2-year warranty"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_email_wizard_form
+msgid "e.g. offer a call next week, mention the new delivery date 12 March"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid "e.g. organic, vegan, made in Germany"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_connection_view_form
+msgid "http://localhost:11434/v1"
+msgstr ""
+
+#. module: innosynch_ai
+#: model_terms:ir.ui.view,arch_db:innosynch_ai.innosynch_ai_product_text_wizard_form
+msgid ""
+"products selected.\n"
+"                    The texts are generated and written directly, one product after the other."
+msgstr ""
+
+#. module: innosynch_ai
+#. odoo-python
+#: code:addons/innosynch_ai/models/ai_connection.py:0
+msgid "required, e.g. llama3.3"
+msgstr ""

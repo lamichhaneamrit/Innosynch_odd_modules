@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Innosynch - License LGPL-3.0 or later -->
+<odoo>
+    <record id="innosynch_ai_translate_wizard_form" model="ir.ui.view">
+        <field name="name">innosynch.ai.translate.wizard.form</field>
+        <field name="model">innosynch.ai.translate.wizard</field>
+        <field name="arch" type="xml">
+            <form string="AI Translate">
+                <field name="has_ecommerce" invisible="1"/>
+                <field name="active_lang_count" invisible="1"/>
+                <div class="alert alert-warning" role="alert" invisible="active_lang_count &gt; 1">
+                    Only one language is active. Activate the languages you sell in first.
+                    <button name="action_open_languages" type="object" string="Manage Languages"
+                            class="btn-link p-0 ms-1"/>
+                </div>
+                <group>
+                    <group string="Languages">
+                        <field name="product_tmpl_ids" widget="many2many_tags" readonly="1"/>
+                        <field name="source_lang"/>
+                        <field name="target_lang_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    </group>
+                    <group string="Texts to translate">
+                        <field name="translate_name"/>
+                        <field name="translate_sale"/>
+                        <field name="translate_ecommerce" invisible="not has_ecommerce"/>
+                    </group>
+                </group>
+                <p class="text-muted">
+                    Existing translations of the selected texts are replaced. You can still
+                    edit every translation afterwards with the language button next to the field.
+                </p>
+                <footer>
+                    <button name="action_translate" type="object" string="Translate" icon="fa-language"
+                            class="btn-primary" data-hotkey="q"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_innosynch_ai_translate" model="ir.actions.act_window">
+        <field name="name">AI: Translate Products</field>
+        <field name="res_model">innosynch.ai.translate.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{'default_product_tmpl_ids': active_ids}</field>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">list,kanban</field>
+        <field name="group_ids" eval="[(4, ref('innosynch_ai.group_ai_user'))]"/>
+    </record>
+</odoo>

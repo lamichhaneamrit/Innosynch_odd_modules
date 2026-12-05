@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Innosynch - License LGPL-3.0 or later -->
+<odoo>
+    <menuitem id="menu_innosynch_ai_root" name="Innosynch AI"
+              parent="sale.menu_sale_config" sequence="90"
+              groups="group_ai_user"/>
+    <menuitem id="menu_innosynch_ai_connection" name="Connections"
+              parent="menu_innosynch_ai_root" action="action_innosynch_ai_connection"
+              sequence="10" groups="group_ai_manager"/>
+    <menuitem id="menu_innosynch_ai_settings" name="Settings"
+              parent="menu_innosynch_ai_root" action="action_innosynch_ai_settings"
+              sequence="20" groups="group_ai_manager"/>
+    <menuitem id="menu_innosynch_ai_log" name="Usage Log"
+              parent="menu_innosynch_ai_root" action="action_innosynch_ai_log" sequence="30"/>
+</odoo>

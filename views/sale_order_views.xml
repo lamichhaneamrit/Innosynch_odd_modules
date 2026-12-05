@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Innosynch - License LGPL-3.0 or later -->
+<odoo>
+    <record id="view_order_form" model="ir.ui.view">
+        <field name="name">sale.order.form.innosynch.ai</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/field[@name='state']" position="before">
+                <button name="action_isy_ai_summary" type="object" string="AI Summary"
+                        icon="fa-magic" groups="innosynch_ai.group_ai_user" help="Post a short AI summary of this order in the chatter"/>
+                <button name="action_isy_ai_email" type="object" string="AI E-mail"
+                        icon="fa-envelope-o" groups="innosynch_ai.group_ai_user" help="Draft an e-mail to the customer in their language"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

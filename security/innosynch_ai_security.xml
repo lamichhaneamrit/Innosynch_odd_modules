@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Innosynch - License LGPL-3.0 or later -->
+<odoo>
+    <record id="res_groups_privilege_innosynch_ai" model="res.groups.privilege">
+        <field name="name">Innosynch AI</field>
+        <field name="sequence">90</field>
+        <field name="category_id" ref="base.module_category_productivity"/>
+    </record>
+
+    <record id="group_ai_user" model="res.groups">
+        <field name="name">User</field>
+        <field name="sequence">10</field>
+        <field name="privilege_id" ref="res_groups_privilege_innosynch_ai"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        <field name="comment">Can use the AI buttons with the AI connections allowed for their groups.</field>
+    </record>
+
+    <record id="group_ai_manager" model="res.groups">
+        <field name="name">Administrator</field>
+        <field name="sequence">20</field>
+        <field name="privilege_id" ref="res_groups_privilege_innosynch_ai"/>
+        <field name="implied_ids" eval="[(4, ref('group_ai_user'))]"/>
+        <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+        <field name="comment">Manages AI connections and API keys, chooses which AI handles which feature and sees the usage of all users.</field>
+    </record>
+
+    <record id="rule_innosynch_ai_log_own" model="ir.rule">
+        <field name="name">AI log: users see their own requests</field>
+        <field name="model_id" ref="model_innosynch_ai_log"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_ai_user'))]"/>
+    </record>
+    <record id="rule_innosynch_ai_log_manager" model="ir.rule">
+        <field name="name">AI log: administrators see all requests</field>
+        <field name="model_id" ref="model_innosynch_ai_log"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_ai_manager'))]"/>
+    </record>
+
+    <record id="rule_innosynch_ai_connection_allowed" model="ir.rule">
+        <field name="name">AI connections: users see the connections allowed for them</field>
+        <field name="model_id" ref="model_innosynch_ai_connection"/>
+        <field name="domain_force">['|', ('group_ids', '=', False), ('group_ids', 'in', user.all_group_ids.ids)]</field>
+        <field name="groups" eval="[(4, ref('group_ai_user'))]"/>
+    </record>
+    <record id="rule_innosynch_ai_connection_manager" model="ir.rule">
+        <field name="name">AI connections: administrators see all</field>
+        <field name="model_id" ref="model_innosynch_ai_connection"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_ai_manager'))]"/>
+    </record>
+</odoo>

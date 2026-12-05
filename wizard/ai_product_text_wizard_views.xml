@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Innosynch - License LGPL-3.0 or later -->
+<odoo>
+    <record id="innosynch_ai_product_text_wizard_form" model="ir.ui.view">
+        <field name="name">innosynch.ai.product.text.wizard.form</field>
+        <field name="model">innosynch.ai.product.text.wizard</field>
+        <field name="arch" type="xml">
+            <form string="AI Product Text">
+                <field name="state" invisible="1"/>
+                <field name="has_ecommerce" invisible="1"/>
+                <field name="product_count" invisible="1"/>
+                <div class="alert alert-info" role="status" invisible="product_count &lt;= 1">
+                    <field name="product_count" class="fw-bold" readonly="1"/> products selected.
+                    The texts are generated and written directly, one product after the other.
+                </div>
+                <group invisible="state == 'preview'">
+                    <group string="Style">
+                        <field name="product_tmpl_ids" widget="many2many_tags" readonly="1"/>
+                        <field name="lang"/>
+                        <field name="tone"/>
+                        <field name="length"/>
+                    </group>
+                    <group string="Content">
+                        <field name="keywords" placeholder="e.g. organic, vegan, made in Germany"/>
+                        <field name="instructions" placeholder="e.g. mention the 2-year warranty" rows="3"/>
+                        <field name="write_sale"/>
+                        <field name="write_ecommerce" invisible="not has_ecommerce"/>
+                    </group>
+                </group>
+                <div invisible="state != 'preview'">
+                    <p class="text-muted">Review and edit the texts, then click <strong>Apply</strong>.</p>
+                    <group>
+                        <field name="result_sale" invisible="not write_sale"/>
+                        <field name="result_ecommerce" invisible="not write_ecommerce or not has_ecommerce"
+                               options="{'resizable': true}"/>
+                    </group>
+                </div>
+                <footer>
+                    <button name="action_generate" type="object" string="Generate" icon="fa-magic"
+                            class="btn-primary" invisible="state == 'preview' or product_count &gt; 1"
+                            data-hotkey="q"/>
+                    <button name="action_generate_apply_all" type="object" string="Generate &amp; Apply"
+                            icon="fa-magic" class="btn-primary" invisible="product_count &lt;= 1"
+                            data-hotkey="q"/>
+                    <button name="action_apply" type="object" string="Apply" class="btn-primary"
+                            invisible="state != 'preview'" data-hotkey="q"/>
+                    <button name="action_generate" type="object" string="Regenerate" icon="fa-refresh"
+                            class="btn-secondary" invisible="state != 'preview'"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_innosynch_ai_product_text" model="ir.actions.act_window">
+        <field name="name">AI: Write Product Texts</field>
+        <field name="res_model">innosynch.ai.product.text.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{'default_product_tmpl_ids': active_ids}</field>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">list,kanban</field>
+        <field name="group_ids" eval="[(4, ref('innosynch_ai.group_ai_user'))]"/>
+    </record>
+</odoo>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Innosynch - License LGPL-3.0 or later -->
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.innosynch.ai</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Innosynch AI" string="Innosynch AI" name="innosynch_ai"
+                     groups="innosynch_ai.group_ai_manager">
+                    <field name="isy_ai_connection_count" invisible="1"/>
+                    <block title="AI Connections" name="innosynch_ai_connections">
+                        <setting id="isy_ai_connections_setting" string="Connections"
+                                 help="Add ChatGPT, Claude, Gemini, Mistral or any OpenAI-compatible AI with your own API key. Add, archive or delete them at any time.">
+                            <div class="mt8" invisible="isy_ai_connection_count">
+                                <span class="text-warning">No AI connection yet. Start here:</span>
+                            </div>
+                            <button name="%(innosynch_ai.action_innosynch_ai_connection)d" type="action"
+                                    string="Manage AI Connections" icon="oi-arrow-right" class="btn-link"/>
+                        </setting>
+                        <setting id="isy_ai_access_setting" string="Who may use AI"
+                                 help="Give users the access right 'Innosynch AI: User' in Settings > Users. Limit a connection to some groups with its 'Allowed Groups' field.">
+                            <button name="%(base.action_res_users)d" type="action"
+                                    string="Manage Users" icon="oi-arrow-right" class="btn-link"/>
+                        </setting>
+                    </block>
+                    <block title="Which AI does what" name="innosynch_ai_features">
+                        <setting id="isy_ai_default_setting" string="Default AI"
+                                 help="Used by every feature without its own choice below.">
+                            <field name="isy_ai_default_connection_id" options="{'no_create': True}"/>
+                        </setting>
+                        <setting id="isy_ai_feature_setting" string="Per Feature (optional)"
+                                 help="E.g. a strong model for shop texts and a cheap one for summaries.">
+                            <div class="content-group">
+                                <div class="row mt8">
+                                    <label for="isy_ai_connection_product_text_id" class="col-lg-4 o_light_label"/>
+                                    <field name="isy_ai_connection_product_text_id" class="col-lg-7"
+                                           placeholder="Default AI" options="{'no_create': True}"/>
+                                </div>
+                                <div class="row">
+                                    <label for="isy_ai_connection_translate_id" class="col-lg-4 o_light_label"/>
+                                    <field name="isy_ai_connection_translate_id" class="col-lg-7"
+                                           placeholder="Default AI" options="{'no_create': True}"/>
+                                </div>
+                                <div class="row">
+                                    <label for="isy_ai_connection_order_summary_id" class="col-lg-4 o_light_label"/>
+                                    <field name="isy_ai_connection_order_summary_id" class="col-lg-7"
+                                           placeholder="Default AI" options="{'no_create': True}"/>
+                                </div>
+                                <div class="row">
+                                    <label for="isy_ai_connection_order_email_id" class="col-lg-4 o_light_label"/>
+                                    <field name="isy_ai_connection_order_email_id" class="col-lg-7"
+                                           placeholder="Default AI" options="{'no_create': True}"/>
+                                </div>
+                            </div>
+                        </setting>
+                        <setting id="isy_ai_brand_voice_setting" string="Brand Voice"
+                                 help="Optional style rules added to every AI text.">
+                            <div class="content-group mt8">
+                                <field name="isy_ai_brand_voice" placeholder="e.g. Friendly, short sentences, no emojis"/>
+                            </div>
+                        </setting>
+                        <setting id="isy_ai_log_setting" string="Usage Log"
+                                 help="Every AI request with user, tokens and duration. Prompts and answers are never stored.">
+                            <button name="%(innosynch_ai.action_innosynch_ai_log)d" type="action"
+                                    string="Open Usage Log" icon="oi-arrow-right" class="btn-link"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_innosynch_ai_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'module': 'innosynch_ai', 'bin_size': False}</field>
+    </record>
+</odoo>

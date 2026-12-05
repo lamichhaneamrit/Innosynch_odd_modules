@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_innosynch_ai_connection_user,innosynch.ai.connection user,model_innosynch_ai_connection,group_ai_user,1,0,0,0
+access_innosynch_ai_connection_manager,innosynch.ai.connection manager,model_innosynch_ai_connection,group_ai_manager,1,1,1,1
+access_innosynch_ai_log_user,innosynch.ai.log user,model_innosynch_ai_log,group_ai_user,1,0,0,0
+access_innosynch_ai_log_manager,innosynch.ai.log manager,model_innosynch_ai_log,group_ai_manager,1,0,0,1
+access_innosynch_ai_product_text_wizard,innosynch.ai.product.text.wizard,model_innosynch_ai_product_text_wizard,group_ai_user,1,1,1,1
+access_innosynch_ai_translate_wizard,innosynch.ai.translate.wizard,model_innosynch_ai_translate_wizard,group_ai_user,1,1,1,1
+access_innosynch_ai_email_wizard,innosynch.ai.email.wizard,model_innosynch_ai_email_wizard,group_ai_user,1,1,1,1

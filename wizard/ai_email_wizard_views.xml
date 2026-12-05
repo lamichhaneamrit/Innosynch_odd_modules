@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Innosynch - License LGPL-3.0 or later -->
+<odoo>
+    <record id="innosynch_ai_email_wizard_form" model="ir.ui.view">
+        <field name="name">innosynch.ai.email.wizard.form</field>
+        <field name="model">innosynch.ai.email.wizard</field>
+        <field name="arch" type="xml">
+            <form string="AI E-mail Draft">
+                <group>
+                    <group>
+                        <field name="order_id"/>
+                        <field name="partner_id"/>
+                        <field name="lang"/>
+                    </group>
+                    <group>
+                        <field name="intent"/>
+                        <field name="instructions" rows="3"
+                               placeholder="e.g. offer a call next week, mention the new delivery date 12 March"/>
+                    </group>
+                </group>
+                <p class="text-muted">
+                    The draft opens in the normal e-mail editor. Nothing is sent until you click Send.
+                </p>
+                <footer>
+                    <button name="action_draft" type="object" string="Write Draft" icon="fa-magic"
+                            class="btn-primary" data-hotkey="q"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>
