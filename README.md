@@ -7,6 +7,7 @@ This repository is a collection of Odoo addons maintained by Innosynch. Each add
 | Addon | Odoo version | Description | Documentation |
 |---|---|---|---|
 | [`innosynch_ai`](innosynch_ai/) | 19.0 | AI-assisted product text writing and translation, sales-order summaries, and customer e-mail drafts. | [Module README](innosynch_ai/README.md) |
+| [`innosynch_product_feeds`](innosynch_product_feeds/) | 19.0 | Product catalogue feeds for Google Merchant Center, Meta Shops, and CSV/XML integrations. | [Module README](innosynch_product_feeds/README.md) |
 
 Each addon has its own technical name and can be installed independently. Follow the module-specific README for features, configuration, requirements, and tests.
 
@@ -23,7 +24,8 @@ For example, the repository root contains `innosynch_ai/`, whose Odoo technical 
 ```text
 .
 ├── README.md                 # This collection overview
-└── innosynch_ai/              # Standalone Odoo addon
+├── innosynch_ai/              # Standalone Odoo addon
+└── innosynch_product_feeds/   # Standalone Odoo addon
     ├── __manifest__.py
     ├── README.md              # Addon documentation
     ├── models/

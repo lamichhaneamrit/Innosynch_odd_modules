@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="innosynch_product_feed_view_list" model="ir.ui.view">
+        <field name="name">innosynch.product.feed.list</field>
+        <field name="model">innosynch.product.feed</field>
+        <field name="arch" type="xml">
+            <list string="Product Feeds">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="channel"/>
+                <field name="file_format"/>
+                <field name="website_id" groups="website.group_multi_website"/>
+                <field name="lang_id"/>
+                <field name="pricelist_id"/>
+                <field name="product_count"/>
+                <field name="issue_count" decoration-warning="issue_count &gt; 0"/>
+                <field name="last_generated"/>
+                <field name="active" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="innosynch_product_feed_view_form" model="ir.ui.view">
+        <field name="name">innosynch.product.feed.form</field>
+        <field name="model">innosynch.product.feed</field>
+        <field name="arch" type="xml">
+            <form string="Product Feed">
+                <header>
+                    <button name="action_generate" type="object" string="Generate Now"
+                            class="btn-primary" invisible="not id"/>
+                    <button name="action_open_feed" type="object" string="Open Feed"
+                            invisible="not id"/>
+                    <button name="action_new_token" type="object" string="New Secret URL"
+                            invisible="not id"
+                            confirm="The current URL stops working. You must enter the new URL in Google Merchant Center or Meta Commerce Manager. Continue?"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_products" type="object" class="oe_stat_button"
+                                icon="fa-cubes" invisible="not id">
+                            <field name="product_count" widget="statinfo" string="Products"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Google Shopping Germany"/></h1>
+                    </div>
+                    <group invisible="not id">
+                        <field name="feed_url" widget="CopyClipboardChar" readonly="1"/>
+                    </group>
+                    <div class="alert alert-info" role="status" invisible="id">
+                        Save the feed to get its URL. Paste the URL into Google Merchant Center
+                        (Products &gt; Add products from a file &gt; scheduled fetch) or Meta
+                        Commerce Manager (Catalog &gt; Data sources &gt; Data feed &gt; scheduled feed).
+                    </div>
+                    <group>
+                        <group string="Channel">
+                            <field name="channel" widget="radio"/>
+                            <field name="file_format" widget="radio" options="{'horizontal': true}"/>
+                            <field name="website_id" groups="website.group_multi_website"
+                                   options="{'no_create': True}"/>
+                            <field name="company_id" invisible="1"/>
+                            <field name="website_lang_ids" invisible="1"/>
+                            <field name="lang_id" options="{'no_create': True}"/>
+                        </group>
+                        <group string="Prices">
+                            <field name="pricelist_id" options="{'no_create': True}"/>
+                            <field name="currency_id"/>
+                            <field name="price_tax_included"/>
+                            <field name="show_sale_price"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Products" name="products">
+                            <group>
+                                <group string="Which products">
+                                    <field name="product_domain" widget="domain"
+                                           options="{'model': 'product.product', 'in_dialog': True}"/>
+                                    <div class="text-muted" colspan="2">
+                                        Only published products that can be sold are listed.
+                                        Exclude single products on the product form (Sales tab).
+                                    </div>
+                                </group>
+                                <group string="Stock">
+                                    <field name="include_out_of_stock"/>
+                                    <field name="warehouse_id" options="{'no_create': True}"/>
+                                </group>
+                            </group>
+                            <group>
+                                <group string="Content">
+                                    <field name="default_brand"/>
+                                    <field name="max_additional_images"/>
+                                </group>
+                                <group string="Refresh">
+                                    <field name="auto_refresh"/>
+                                    <field name="refresh_interval" invisible="not auto_refresh"/>
+                                    <field name="last_generated"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Issues" name="issues" invisible="not last_generated">
+                            <field name="issue_count" invisible="1"/>
+                            <div class="alert alert-success" role="status" invisible="issue_count">
+                                No issues found in the last run.
+                            </div>
+                            <field name="issues" nolabel="1" invisible="not issue_count"
+                                   class="font-monospace"/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="innosynch_product_feed_view_search" model="ir.ui.view">
+        <field name="name">innosynch.product.feed.search</field>
+        <field name="model">innosynch.product.feed</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <filter name="google" string="Google" domain="[('channel', '=', 'google')]"/>
+                <filter name="meta" string="Meta" domain="[('channel', '=', 'meta')]"/>
+                <filter name="other" string="Other" domain="[('channel', '=', 'other')]"/>
+                <separator/>
+                <filter name="with_issues" string="With Issues" domain="[('issue_count', '>', 0)]"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_channel" string="Channel" context="{'group_by': 'channel'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="innosynch_product_feed_action" model="ir.actions.act_window">
+        <field name="name">Product Feeds</field>
+        <field name="res_model">innosynch.product.feed</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first product feed</p>
+            <p>
+                One feed per channel and country: Google Merchant Center, Meta (Facebook &amp;
+                Instagram Shops) or any tool that reads CSV or XML. Paste the feed URL into the
+                channel once; prices and stock stay up to date automatically.
+            </p>
+        </field>
+    </record>
+</odoo>

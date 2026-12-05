@@ -1,0 +1,599 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* innosynch_product_feeds
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 20:11+0000\n"
+"PO-Revision-Date: 2026-12-05 20:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid ""
+"\n"
+"... and %s more"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "%(count)s products in the feed, %(issues)s issues."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "%s (copy)"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "%s feeds refreshed."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__access_token
+msgid "Access Token"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__active
+msgid "Active"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_product__isy_feed_brand
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_template__isy_feed_brand
+msgid "Brand"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_product_product__isy_feed_brand
+#: model:ir.model.fields,help:innosynch_product_feeds.field_product_template__isy_feed_brand
+msgid "Brand in the product feeds. Empty: the feed's default brand is used."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__innosynch_product_feed__file_format__csv
+msgid "CSV"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__channel
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_search
+msgid "Channel"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__company_id
+msgid "Company"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_product__isy_feed_condition
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_template__isy_feed_condition
+msgid "Condition"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Content"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.actions.act_window,help:innosynch_product_feeds.innosynch_product_feed_action
+msgid "Create your first product feed"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__channel
+msgid ""
+"Decides the column names and values, following the specification of the "
+"channel."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__default_brand
+msgid "Default Brand"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__display_name
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_public_category__display_name
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_template__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_product__isy_feed_exclude
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_template__isy_feed_exclude
+msgid "Exclude from Product Feeds"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__max_additional_images
+msgid "Extra Images per Product"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "Extra images per product must be between 0 and 10."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__feed_data
+msgid "Feed File"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__feed_filename
+msgid "Feed Filename"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__feed_url
+msgid "Feed URL"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__file_format
+msgid "File Format"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.product_template_form_view_inherit_isy_feeds
+msgid "From the website category"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Generate Now"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_search
+msgid "Google"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__innosynch_product_feed__channel__google
+msgid "Google Merchant Center"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_product__isy_google_category
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_public_category__isy_google_category
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_template__isy_google_category
+msgid "Google Product Category"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__max_additional_images
+msgid ""
+"Google and Meta accept up to 10 extra images (from the product's extra "
+"media)."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_product_public_category__isy_google_category
+msgid ""
+"Google's product taxonomy, as ID (e.g. 6392) or full path (e.g. 'Furniture >"
+" Tables'). Used by the product feeds for all products of this category, "
+"unless the product has its own value. Meta accepts it too."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__id
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_public_category__id
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_product_template__id
+msgid "ID"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model,name:innosynch_product_feeds.model_innosynch_product_feed
+msgid "Innosynch Product Feed"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.actions.server,name:innosynch_product_feeds.ir_cron_refresh_feeds_ir_actions_server
+msgid "Innosynch Product Feeds: refresh feeds"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__issue_count
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__issues
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Issues"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__lang_id
+msgid "Language"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__lang_id
+msgid "Language of titles, descriptions and links."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__website_lang_ids
+msgid "Languages"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__last_generated
+msgid "Last Generated"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__include_out_of_stock
+msgid "List Out-of-Stock Products"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__include_out_of_stock
+msgid ""
+"List them as 'out of stock'. Ads platforms then stop ads for them, but keep "
+"their history. Uncheck to leave them out of the feed."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_search
+msgid "Meta"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__innosynch_product_feed__channel__meta
+msgid "Meta (Facebook & Instagram)"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__name
+msgid "Name"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_product_product__isy_feed_exclude
+#: model:ir.model.fields,help:innosynch_product_feeds.field_product_template__isy_feed_exclude
+msgid "Never list this product in any product feed (Meta, Google, CSV/XML)."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__product_template__isy_feed_condition__new
+msgid "New"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "New Secret URL"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "No issues found in the last run."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.actions.act_window,help:innosynch_product_feeds.innosynch_product_feed_action
+msgid ""
+"One feed per channel and country: Google Merchant Center, Meta (Facebook &amp;\n"
+"                Instagram Shops) or any tool that reads CSV or XML. Paste the feed URL into the\n"
+"                channel once; prices and stock stay up to date automatically."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__product_domain
+msgid ""
+"Only products matching this filter are listed. Products must also be "
+"published, can be sold, and must not be excluded from feeds."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid ""
+"Only published products that can be sold are listed.\n"
+"                                        Exclude single products on the product form (Sales tab)."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Open Feed"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_search
+msgid "Other"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__innosynch_product_feed__channel__other
+msgid "Other (price comparison, marketplace, ...)"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_product_product__isy_google_category
+#: model:ir.model.fields,help:innosynch_product_feeds.field_product_template__isy_google_category
+msgid ""
+"Overrides the Google category of the website category for this product."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__pricelist_id
+msgid "Pricelist"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Prices"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__price_tax_included
+msgid "Prices Including Taxes"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model,name:innosynch_product_feeds.model_product_template
+msgid "Product"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Product Feed"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.actions.act_window,name:innosynch_product_feeds.innosynch_product_feed_action
+#: model:ir.ui.menu,name:innosynch_product_feeds.menu_innosynch_product_feeds
+#: model:ir.ui.menu,name:innosynch_product_feeds.menu_innosynch_product_feeds_sales
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_list
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.product_template_form_view_inherit_isy_feeds
+msgid "Product Feeds"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__product_domain
+msgid "Product Filter"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Products"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "Products in %s"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__product_count
+msgid "Products in Feed"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "Products of %s, generated by Innosynch Product Feeds"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__website_id
+msgid ""
+"Products published on this website are listed, with links to this website."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Refresh"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__auto_refresh
+msgid "Refresh Automatically"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__refresh_interval
+msgid "Refresh Every (Hours)"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "Refresh at most every hour (1 or more)."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__product_template__isy_feed_condition__refurbished
+msgid "Refurbished"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__price_tax_included
+msgid ""
+"Required in the EU and most other countries: show prices with VAT. Uncheck "
+"only for the US, Canada, or business-to-business feeds."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid ""
+"Save the feed to get its URL. Paste the URL into Google Merchant Center\n"
+"                        (Products &gt; Add products from a file &gt; scheduled fetch) or Meta\n"
+"                        Commerce Manager (Catalog &gt; Data sources &gt; Data feed &gt; scheduled feed)."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__show_sale_price
+msgid "Show Discounts as Sale Price"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Stock"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__warehouse_id
+msgid "Stock From Warehouse"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__warehouse_id
+msgid "Stock is counted in this warehouse only. Empty: all warehouses."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid ""
+"The current URL stops working. You must enter the new URL in Google Merchant"
+" Center or Meta Commerce Manager. Continue?"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__refresh_interval
+msgid ""
+"The feed file is rebuilt in the background at this interval. Ads platforms "
+"usually fetch the feed once a day."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "The product filter is not valid: %s"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__product_template__isy_feed_condition__used
+msgid "Used"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__default_brand
+msgid "Used for products without their own brand."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,field_description:innosynch_product_feeds.field_innosynch_product_feed__website_id
+msgid "Website"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model,name:innosynch_product_feeds.model_product_public_category
+msgid "Website Product Category"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields,help:innosynch_product_feeds.field_innosynch_product_feed__show_sale_price
+msgid ""
+"When the pricelist gives a lower price than the sales price, send the sales "
+"price as 'price' and the lower one as 'sale_price'. Shops and ads then show "
+"the old price crossed out."
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "Which products"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_search
+msgid "With Issues"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model:ir.model.fields.selection,name:innosynch_product_feeds.selection__innosynch_product_feed__file_format__xml
+msgid "XML"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "barcode %s is not a valid GTIN (EAN/UPC), not sent"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.product_public_category_form_view_inherit_isy_feeds
+msgid "e.g. 6392 or Furniture > Tables"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#: model_terms:ir.ui.view,arch_db:innosynch_product_feeds.innosynch_product_feed_view_form
+msgid "e.g. Google Shopping Germany"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "left out: no price"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid ""
+"no barcode (GTIN) and no internal reference: sent with identifier_exists=no"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "no image: Google and Meta reject items without an image"
+msgstr ""
+
+#. module: innosynch_product_feeds
+#. odoo-python
+#: code:addons/innosynch_product_feeds/models/product_feed.py:0
+msgid "the filter must be a list"
+msgstr ""
