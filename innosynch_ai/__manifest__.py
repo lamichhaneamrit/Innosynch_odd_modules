@@ -9,6 +9,7 @@
     "category": "Productivity",
     "author": "Innosynch",
     "maintainer": "Innosynch",
+    "website": "https://innosynch.com",
     "license": "LGPL-3",
     "depends": ["sale_management"],
     "external_dependencies": {"python": ["requests"]},

@@ -29,7 +29,7 @@ directly; there is no extra subscription.
 9. [Privacy and data protection](#privacy-and-data-protection)
 10. [Troubleshooting](#troubleshooting)
 11. [For developers](#for-developers)
-12. [Publishing and releases](#publishing-and-releases)
+12. [Source code and releases](#source-code-and-releases)
 13. [License](#license)
 
 ---
@@ -311,38 +311,14 @@ The command requires an installed Odoo server and a database configured for it. 
 
 ---
 
-## Publishing and releases
+## Source code and releases
 
-### GitHub
+Source code, issues and new versions: [github.com/lamichhaneamrit/Innosynch_odd_modules](https://github.com/lamichhaneamrit/Innosynch_odd_modules)
+(branch `19.0` for Odoo 19). The addon directory and technical name are `innosynch_ai`; keep them unchanged,
+because model names, access rules, tests and translations refer to it.
 
-The addon technical name and directory are **`innosynch_ai`**. This project is published in the GitHub repository [`lamichhaneamrit/Innosynch_odd_modules`](https://github.com/lamichhaneamrit/Innosynch_odd_modules); the repository name does not need to match the Odoo addon name. Keep the addon directory and technical name unchanged because Odoo model names, access rules, tests, and translations refer to it.
-
-To publish a copy of this addon to GitHub, create a repository under your account, then run these commands from the addon directory:
-
-```bash
-git init
-git add .
-git commit -m "Initial release of Innosynch AI Assistant"
-git branch -M main
-git remote add origin https://github.com/<YOUR-ACCOUNT>/Innosynch_odd_modules.git
-git push -u origin main
-```
-
-Replace `<YOUR-ACCOUNT>` with your GitHub username or organization. Before making a repository public, review the staged files and confirm that they contain no API keys, customer data, database backups, or other private material. The `.pyc` files sometimes created by Python are not source files and should not be included in a public release.
-
-### Odoo Apps
-
-The addon is structured as a single Odoo module. For an Odoo Apps submission, prepare a release archive containing the `innosynch_ai` addon directory with `__manifest__.py` directly inside it, plus the required Python, XML, CSV, translation, license, and static description files. Do not include local virtual environments, databases, API keys, or Python cache files.
-
-Before submitting a release:
-
-- Install the archive into a clean Odoo 19 database and run the module tests.
-- Check the manifest version, dependencies, license, author/maintainer details, and listing images.
-- Review the listing description and screenshots in `static/description/`.
-- Verify that the archive has the expected top-level module directory and that the module installs and upgrades.
-- Check the current Odoo Apps submission requirements and complete the submission through your Odoo account. A README and a GitHub repository do not by themselves publish or certify an app.
-
-Use a versioned Git tag and matching addon manifest version for each release so users can identify the exact source version.
+Each release raises the manifest version (`19.0.x.y.z`). After updating the files, upgrade the module in
+**Apps** (or run Odoo with `-u innosynch_ai`).
 
 ---
 
@@ -360,4 +336,4 @@ are trademarks of their owners. This module is not affiliated with or endorsed b
 
 Need another AI feature, a connector or an Odoo customization? **Innosynch** builds
 Odoo modules for companies across Europe.
-<!-- TODO (Innosynch): add your contact e-mail and website here -->
+Visit **[innosynch.com](https://innosynch.com)**.
