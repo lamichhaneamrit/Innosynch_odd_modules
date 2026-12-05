@@ -315,7 +315,7 @@ The command requires an installed Odoo server and a database configured for it. 
 
 ### GitHub
 
-The addon technical name and directory are **`innosynch_ai`**. This project is published in the GitHub repository [`lamichhaneamrit/Innosynch_ai_odoo`](https://github.com/lamichhaneamrit/Innosynch_ai_odoo); the repository name does not need to match the Odoo addon name. Keep the addon directory and technical name unchanged because Odoo model names, access rules, tests, and translations refer to it.
+The addon technical name and directory are **`innosynch_ai`**. This project is published in the GitHub repository [`lamichhaneamrit/Innosynch_odd_modules`](https://github.com/lamichhaneamrit/Innosynch_odd_modules); the repository name does not need to match the Odoo addon name. Keep the addon directory and technical name unchanged because Odoo model names, access rules, tests, and translations refer to it.
 
 To publish a copy of this addon to GitHub, create a repository under your account, then run these commands from the addon directory:
 
@@ -324,7 +324,7 @@ git init
 git add .
 git commit -m "Initial release of Innosynch AI Assistant"
 git branch -M main
-git remote add origin https://github.com/<YOUR-ACCOUNT>/Innosynch_ai_odoo.git
+git remote add origin https://github.com/<YOUR-ACCOUNT>/Innosynch_odd_modules.git
 git push -u origin main
 ```
 
