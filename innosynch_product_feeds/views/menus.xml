@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_innosynch_product_feeds"
+              name="Product Feeds"
+              parent="website_sale.menu_catalog"
+              action="innosynch_product_feed_action"
+              sequence="90"
+              groups="sales_team.group_sale_manager,website.group_website_designer"/>
+    <menuitem id="menu_innosynch_product_feeds_sales"
+              name="Product Feeds"
+              parent="sale.menu_sale_config"
+              action="innosynch_product_feed_action"
+              sequence="90"
+              groups="sales_team.group_sale_manager"/>
+</odoo>

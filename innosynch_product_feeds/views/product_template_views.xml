@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_inherit_isy_feeds" model="ir.ui.view">
+        <field name="name">product.template.form.innosynch.feeds</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='sales']" position="inside">
+                <group string="Product Feeds" name="isy_product_feeds"
+                       groups="sales_team.group_sale_manager,website.group_website_designer">
+                    <field name="isy_feed_exclude"/>
+                    <field name="isy_feed_brand" invisible="isy_feed_exclude"/>
+                    <field name="isy_feed_condition" invisible="isy_feed_exclude"/>
+                    <field name="isy_google_category" invisible="isy_feed_exclude"
+                           placeholder="From the website category"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
